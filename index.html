@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Night Clock uygulamasının gizlilik politikası.">
+  <title>Night Clock – Gizlilik Politikası</title>
+  <style>
+    :root { color-scheme: light; --ink:#202431; --muted:#626b7a; --line:#e5e8ef; --accent:#3157a4; --bg:#f6f7fb; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    main { max-width:850px; margin:40px auto; padding:36px; background:#fff; border:1px solid var(--line); border-radius:18px; box-shadow:0 8px 30px rgba(25,35,60,.06); }
+    h1 { margin:0 0 8px; font-size:2rem; line-height:1.2; }
+    h2 { margin:30px 0 8px; font-size:1.2rem; }
+    p, li { color:#343b49; }
+    .updated { color:var(--muted); font-size:.92rem; margin:0 0 26px; }
+    a { color:var(--accent); overflow-wrap:anywhere; }
+    footer { margin-top:34px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+    @media (max-width:600px) { main { margin:0; padding:24px 18px; border:0; border-radius:0; } h1 { font-size:1.7rem; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Gizlilik Politikası</h1>
+  <p class="updated">Night Clock (Alarm Saat) · Son güncelleme: 30 Kasım 2026</p>
+
+  <p>Bu gizlilik politikası, Night Clock (Alarm Saat) Android uygulamasının hangi bilgilere eriştiğini, bu bilgileri nasıl kullandığını ve kullanıcıların tercihlerini nasıl yönetebileceğini açıklar.</p>
+
+  <h2>1. Uygulama geliştiricisi</h2>
+  <p><strong>Geliştirici:</strong> [ateschten]</p>
+  <p><strong>İletişim:</strong> <a href="mailto:[yakupyar@gmail.com]">[yakupyar@gmail.com]</a></p>
+
+  <h2>2. Erişilen bilgiler ve izinler</h2>
+  <p>Night Clock, temel saat ve alarm işlevlerini cihaz üzerinde çalıştırır. Hava durumu ve konum seçimi özellikleri kullanıldığında aşağıdaki bilgilere erişebilir:</p>
+  <ul>
+    <li><strong>Konum:</strong> Kullanıcı konum iznini verirse uygulama, hava durumunu göstermek amacıyla cihazın GPS veya ağ tabanlı konum servislerinden yaklaşık ya da hassas konum koordinatlarını alabilir.</li>
+    <li><strong>Elle seçilen konum:</strong> Kullanıcı şehir veya ilçe adını kendisi yazarsa bu metin, ilgili konumun koordinatlarını bulmak için Open-Meteo Geocoding API hizmetine gönderilir.</li>
+    <li><strong>Hava durumu isteği:</strong> Hava durumu bilgisi alınırken ilgili enlem ve boylam bilgileri Open-Meteo Forecast API hizmetine gönderilir.</li>
+    <li><strong>Alarm ve görünüm tercihleri:</strong> Alarm ayarları, dil, renk, parlaklık ve benzeri tercihler uygulamanın çalışması için cihazda yerel olarak saklanır. Kullanıcının seçtiği alarm sesi veya görseline ait URI bilgileri de cihazda saklanabilir.</li>
+  </ul>
+  <p>Konum izni verilmezse veya konum özelliği kullanılmazsa, konuma bağlı hava durumu işlevleri doğru çalışmayabilir. Konum izni Android cihaz ayarlarından istenildiği zaman kapatılabilir.</p>
+
+  <h2>3. Bilgilerin kullanımı ve üçüncü taraf hizmetler</h2>
+  <p>Konum bilgileri yalnızca seçilen yerin hava durumunu getirmek ve kullanıcının seçtiği konumu çözümlemek amacıyla kullanılır. Bu işlemler için Open-Meteo hizmetleri kullanılır:</p>
+  <ul>
+    <li>Hava durumu: <a href="https://api.open-meteo.com/">Open-Meteo Forecast API</a></li>
+    <li>Şehir/konum arama: <a href="https://geocoding-api.open-meteo.com/">Open-Meteo Geocoding API</a></li>
+    <li>Hizmetin gizlilik ve kullanım koşulları: <a href="https://open-meteo.com/en/terms">Open-Meteo Terms &amp; Privacy</a></li>
+  </ul>
+  <p>Bu API istekleri sırasında konum koordinatları veya kullanıcının aradığı yer adı Open-Meteo sunucularına iletilebilir. Open-Meteo, ücretsiz API hizmetine ilişkin teknik günlüklerde IP adresi ve coğrafi koordinatlar gibi bilgilerin bulunabileceğini ve bu günlüklerin 90 gün sonra silineceğini belirtir. Bu veriler Open-Meteo'nun kendi gizlilik koşullarına tabidir.</p>
+
+  <h2>4. Reklam, analiz ve hesap</h2>
+  <p>Uygulamanın mevcut sürümünde kullanıcı hesabı oluşturma veya uygulama içi profil hizmeti bulunmaz. Uygulama, geliştirici tarafından işletilen bir reklam ya da kullanıcı davranışı analiz hizmetiyle veri toplamak üzere tasarlanmamıştır. Bu durum, uygulamanın kullandığı işletim sistemi veya üçüncü taraf hizmetlerin kendi teknik kayıtlarını tutmadığı anlamına gelmez.</p>
+
+  <h2>5. Verilerin saklanması ve silinmesi</h2>
+  <p>Alarm, görünüm ve konum tercihlerinin bir bölümü cihazdaki uygulama verilerinde yerel olarak saklanır. Bu veriler geliştiriciye otomatik olarak gönderilmez. Uygulama verilerini Android ayarlarından temizlemek veya uygulamayı kaldırmak, cihazda yerel olarak tutulan uygulama verilerini siler. Üçüncü taraf API sağlayıcısının kendi sunucularındaki teknik kayıtlar ise ilgili sağlayıcının saklama politikasına tabidir.</p>
+
+  <h2>6. Veri güvenliği</h2>
+  <p>Uygulama ile Open-Meteo servisleri arasındaki API iletişimi HTTPS üzerinden yapılır. Bununla birlikte internet üzerinden yapılan hiçbir veri aktarımının mutlak güvenliği garanti edilemez.</p>
+
+  <h2>7. Çocukların gizliliği</h2>
+  <p>Uygulama özellikle çocuklardan kişisel bilgi toplamayı amaçlamaz. Bir ebeveyn veya yasal temsilci, çocuğunun uygulamayı kullanımıyla ilgili bir gizlilik endişesi yaşarsa aşağıdaki iletişim adresinden geliştiriciye ulaşabilir.</p>
+
+  <h2>8. Bu politikadaki değişiklikler</h2>
+  <p>Uygulama özellikleri veya yasal gereklilikler değiştiğinde bu gizlilik politikası güncellenebilir. Güncel metin bu sayfada yayımlanır. Sayfanın üst kısmındaki güncelleme tarihi, son değişikliğin tarihini gösterir.</p>
+
+  <h2>9. İletişim</h2>
+  <p>Gizlilik politikası veya kişisel verilerle ilgili sorularınız için geliştiriciyle şu adresten iletişime geçebilirsiniz:</p>
+  <p><strong>[ateschten]</strong><br><a href="mailto:[yakupyar@gmail.com]">[yakupyar@gmail.com]</a></p>
+
+  <footer>© 2026 Night Clock. Tüm hakları saklıdır.</footer>
+</main>
+</body>
+</html>
